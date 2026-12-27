@@ -1,0 +1,12 @@
+---
+layout: default
+---
+{% if site.posts.size == 0 %}
+<p class="empty">No posts yet.</p>
+{% else %}
+<ul class="posts">
+  {% for post in site.posts %}
+  <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b %Y" }}</time></li>
+  {% endfor %}
+</ul>
+{% endif %}

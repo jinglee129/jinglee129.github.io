@@ -1,0 +1,19 @@
+title: Jing Lee
+url: "https://jinglee129.github.io"
+baseurl: ""
+author:
+  name: Jing Lee
+timezone: Asia/Singapore
+permalink: /:year/:title/
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post}
+exclude: [README.md, Gemfile, Gemfile.lock]
