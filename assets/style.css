@@ -23,8 +23,6 @@ a:hover { text-decoration-thickness: 2px; }
 
 header.site { display: flex; justify-content: space-between; align-items: baseline; padding: 2.5rem 0 3rem; }
 .name { color: var(--ink); font-weight: 600; font-size: 1.375rem; text-decoration: none; }
-.rss { color: var(--soft); text-decoration: none; }
-.rss:hover { color: var(--accent); }
 main { padding-bottom: 5rem; }
 
 .posts { list-style: none; margin: 0; padding: 0; }

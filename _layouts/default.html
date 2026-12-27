@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   {% seo %}
-  {% feed_meta %}
   <link rel="icon" href="{{ '/assets/icon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,7 +16,6 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="site">
     <a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-    <a class="rss" href="{{ '/feed.xml' | relative_url }}">RSS</a>
   </header>
   <main id="main">{{ content }}</main>
 </body>
