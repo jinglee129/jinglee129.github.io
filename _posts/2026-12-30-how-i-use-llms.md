@@ -20,7 +20,7 @@ Training happens in three stages, and each stage adjusts the parameters.
 
 During pre-training, the model is fed a huge amount of internet text, and it learns to predict the next token. This forms its knowledge base. The information stops at a specific date, called the knowledge cutoff.
 
-A pre-trained model only knows how to continue internet documents, so if you feed it a question it might carry on with more questions. Post-training takes that pre-trained model, trains it on example chats, and makes it answer like an assistant.
+A pre-trained model only knows how to continue internet documents, so if you feed it a question, it might return more questions. Post-training takes that pre-trained model, trains it on sample chats, and makes it answer like an assistant.
 
 Reinforcement learning (RL) is trial and error with a score. The model attempts a problem many ways, and whatever led to a right answer gets reinforced.
 
