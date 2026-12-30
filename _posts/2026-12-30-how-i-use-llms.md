@@ -18,7 +18,7 @@ During the entire training phase of a model (all 3 stages), parameters are tuned
 
 Training happens in three stages, and each stage adjusts the parameters.
 
-Pre-training has the model read a huge amount of internet text and learn to predict the next token. This is where its knowledge comes from. The text stops at a certain date, called the knowledge cutoff.
+During pre-training, the model is fed a huge amount of internet text, and it learns to predict the next token. This forms its knowledge base. The information stops at a specific date, called the knowledge cutoff.
 
 A pre-trained model only knows how to continue internet documents, so if you feed it a question it might carry on with more questions. Post-training takes that pre-trained model, trains it on example chats, and makes it answer like an assistant.
 
