@@ -52,9 +52,9 @@ You can also [upload files](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=3090s)
 
 Modalities are the formats of inputs and outputs, such as text, images, audio and video. A model only reads tokens, so each format is converted into tokens in its own way.
 
-[Images](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=6000s) are cut into a grid of small patches, and the patches are lined up in a row. [Audio](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=5269s) is broken down into its frequencies over time and cut into short windows. Each patch or window is matched to the closest one in a fixed set, and that match is the token. Andrej's guess is that [video](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=6550s) is just a series of still images.
+[Images](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=6000s) are cut into a grid of small patches, which are then ordered in a row. [Audio](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=5269s) is dismantled into its frequencies over time and cut into short windows. Each patch or window is matched to the closest one in a fixed vocabulary set, and that match is the token. Andrej guesses that [video](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=6550s) is just a series of still images.
 
-Some modalities are native, which means the model handles the tokens directly. For example, in advanced voice mode the model hears and speaks audio, so it can change its tone. Others are bolted on, which means a separate model translates first. For example, dictation turns your speech into text, so the main model never hears your voice.
+Some modalities are native, which means the model handles the tokens directly. For example, in advanced voice mode, the model hears and speaks audio directly. Other modalities work through a separate model translating first. For example, dictation turns your speech into text first, so the main model never directly processes voice.
 
 ## Habits I found useful
 
