@@ -58,12 +58,12 @@ Some modalities are native, which means the model handles the tokens directly. F
 
 ## Habits I found useful
 
-[Know which model you are using](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=1086s) and what tools it has, because that determines its limits and the type of hallucination to look out for. A closed model answers from training, so its facts might be outdated or made up. A model with internet search has real sources but can still misread them, so check the citations.
+[Be aware of which model you are using](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=1086s) and what tools it has, because that determines its limits and the type of hallucination to look out for.
 
-[Don't read books alone](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=3290s). Paste in the chapter, ask for a summary, then read it yourself and ask questions along the way.
+[Don't read books alone](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=3290s).
 
-[Ask for a conceptual diagram](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=4330s) of a chapter or topic. This is great for visual learners like myself, because you can see how the ideas link together.
+[Ask for a conceptual diagram](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=4330s) of a chapter or topic.
 
-[Transcribe images first](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=6140s). Check that the model read everything correctly before asking your question.
+[Transcribe images](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=6140s) and check that the model read everything correctly first.
 
-[Use memory](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=6790s) to give the model more context. It saves facts about you and adds them to the start of each new chat, so you don't have to repeat yourself.
+[Use memory](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=6790s) to give the model more context.
