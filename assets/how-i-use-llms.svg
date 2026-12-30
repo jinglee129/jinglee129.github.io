@@ -1,0 +1,74 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='760' height='484' viewBox='0 0 760 484' font-family='"STIX Two Text", Georgia, serif' font-size='14' fill='#000'>
+<title>Training comes first, then you and the model build one ordered list</title>
+<defs><marker id='a' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M0 0L10 5L0 10z'/></marker></defs><rect width='760' height='484' fill='#fff'/>
+<text x='24' y='28' font-size='17' font-weight='600'>Training comes first, then you and the model build one ordered list</text>
+<text x='24' y='56' font-size='13'>Before release: training sets the parameters</text>
+<rect x='24' y='68' width='216' height='72' rx='4' fill='none' stroke='#000' stroke-width='1'/>
+<text x='132.0' y='91' font-size='14' font-weight='600' text-anchor='middle'>1. Pre-training</text>
+<text x='132.0' y='109' font-size='13' text-anchor='middle'>Compresses the internet</text>
+<text x='132.0' y='125' font-size='13' text-anchor='middle'>Adds knowledge</text>
+<rect x='272' y='68' width='216' height='72' rx='4' fill='none' stroke='#000' stroke-width='1'/>
+<text x='380.0' y='91' font-size='14' font-weight='600' text-anchor='middle'>2. Post-training</text>
+<text x='380.0' y='109' font-size='13' text-anchor='middle'>Copies human-written chats</text>
+<text x='380.0' y='125' font-size='13' text-anchor='middle'>Adds personality</text>
+<rect x='520' y='68' width='216' height='72' rx='4' fill='none' stroke='#000' stroke-width='1'/>
+<text x='628.0' y='91' font-size='14' font-weight='600' text-anchor='middle'>3. Reinforcement learning</text>
+<text x='628.0' y='109' font-size='13' text-anchor='middle'>Practises problems</text>
+<text x='628.0' y='125' font-size='13' text-anchor='middle'>Adds thinking</text>
+<path d='M240 104H272' fill='none' stroke='#000' marker-end='url(#a)'/>
+<path d='M488 104H520' fill='none' stroke='#000' marker-end='url(#a)'/>
+<path d='M628 140V208H488' fill='none' stroke='#000' marker-end='url(#a)'/>
+<text x='24' y='212' font-size='13'>While you chat: parameters stay fixed</text>
+<rect x='272' y='180' width='216' height='56' rx='4' fill='none' stroke='#000' stroke-width='1'/>
+<text x='380.0' y='203' font-size='14' font-weight='600' text-anchor='middle'>The model</text>
+<text x='380.0' y='221' font-size='13' text-anchor='middle'>About a trillion parameters</text>
+<path d='M380 236V284' fill='none' stroke='#000' marker-end='url(#a)' marker-start='url(#a)'/>
+<text x='394' y='264' font-size='13'>reads the whole list, adds the next token</text>
+<text x='24' y='274' font-size='13' font-weight='600'>New chat starts a fresh list here</text>
+<rect x='24' y='284' width='712' height='72' rx='4' fill='none' stroke='#000' stroke-width='2'/>
+<text x='40' y='306' font-size='14' font-weight='600'>Context window: a one-dimensional, ordered list of tokens</text>
+<rect x='40' y='318' width='36' height='24' rx='4' fill='none' stroke='#000' stroke-width='1'/>
+<text x='58' y='335' font-size='13' text-anchor='middle'>1</text>
+<rect x='84' y='318' width='36' height='24' rx='4' fill='none' stroke='#000' stroke-width='1'/>
+<text x='102' y='335' font-size='13' text-anchor='middle'>2</text>
+<rect x='128' y='318' width='36' height='24' rx='4' fill='none' stroke='#000' stroke-width='1'/>
+<text x='146' y='335' font-size='13' text-anchor='middle'>3</text>
+<rect x='172' y='318' width='36' height='24' rx='4' fill='none' stroke='#000' stroke-width='1'/>
+<text x='190' y='335' font-size='13' text-anchor='middle'>4</text>
+<rect x='216' y='318' width='36' height='24' rx='4' fill='none' stroke='#000' stroke-width='1'/>
+<text x='234' y='335' font-size='13' text-anchor='middle'>5</text>
+<rect x='260' y='318' width='36' height='24' rx='4' fill='none' stroke='#000' stroke-width='1'/>
+<text x='278' y='335' font-size='13' text-anchor='middle'>6</text>
+<rect x='304' y='318' width='36' height='24' rx='4' fill='none' stroke='#000' stroke-width='1'/>
+<text x='322' y='335' font-size='13' text-anchor='middle'>7</text>
+<rect x='348' y='318' width='36' height='24' rx='4' fill='none' stroke='#000' stroke-width='1'/>
+<text x='366' y='335' font-size='13' text-anchor='middle'>8</text>
+<rect x='392' y='318' width='36' height='24' rx='4' fill='none' stroke='#000' stroke-width='1'/>
+<text x='410' y='335' font-size='13' text-anchor='middle'>9</text>
+<rect x='436' y='318' width='36' height='24' rx='4' fill='none' stroke='#000' stroke-width='1'/>
+<text x='454' y='335' font-size='13' text-anchor='middle'>10</text>
+<rect x='480' y='318' width='36' height='24' rx='4' fill='none' stroke='#000' stroke-width='1'/>
+<text x='498' y='335' font-size='13' text-anchor='middle'>11</text>
+<rect x='524' y='318' width='36' height='24' rx='4' fill='none' stroke='#000' stroke-width='1'/>
+<text x='542' y='335' font-size='13' text-anchor='middle'>12</text>
+<rect x='568' y='318' width='36' height='24' rx='4' fill='none' stroke='#000' stroke-width='1'/>
+<text x='586' y='335' font-size='13' text-anchor='middle'>13</text>
+<path d='M616 332H720' fill='none' stroke='#000' marker-end='url(#a)'/>
+<text x='668' y='324' font-size='13' text-anchor='middle'>keeps growing</text>
+<rect x='24' y='404' width='160' height='56' rx='4' fill='none' stroke='#000' stroke-width='1'/>
+<text x='104.0' y='427' font-size='14' font-weight='600' text-anchor='middle'>You</text>
+<text x='104.0' y='445' font-size='13' text-anchor='middle'>your message</text>
+<path d='M104 404V356' fill='none' stroke='#000' marker-end='url(#a)'/>
+<rect x='208' y='404' width='160' height='56' rx='4' fill='none' stroke='#000' stroke-width='1'/>
+<text x='288.0' y='427' font-size='14' font-weight='600' text-anchor='middle'>Files</text>
+<text x='288.0' y='445' font-size='13' text-anchor='middle'>what you upload</text>
+<path d='M288 404V356' fill='none' stroke='#000' marker-end='url(#a)'/>
+<rect x='392' y='404' width='160' height='56' rx='4' fill='none' stroke='#000' stroke-width='1'/>
+<text x='472.0' y='427' font-size='14' font-weight='600' text-anchor='middle'>Internet search</text>
+<text x='472.0' y='445' font-size='13' text-anchor='middle'>pages it finds</text>
+<path d='M472 404V356' fill='none' stroke='#000' marker-end='url(#a)'/>
+<rect x='576' y='404' width='160' height='56' rx='4' fill='none' stroke='#000' stroke-width='1'/>
+<text x='656.0' y='427' font-size='14' font-weight='600' text-anchor='middle'>Python</text>
+<text x='656.0' y='445' font-size='13' text-anchor='middle'>results of its code</text>
+<path d='M656 404V356' fill='none' stroke='#000' marker-end='url(#a)'/>
+</svg>
