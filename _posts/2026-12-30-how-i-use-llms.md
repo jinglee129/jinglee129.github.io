@@ -40,13 +40,13 @@ There are two implications. Firstly, frequency matters; facts repeated all over 
 
 ## Tools
 
-By default, a model is a closed box with no internet and no calculator. Tools let it reach outside that box. The model asks for a tool, the app runs it, and the result is added to the context window as more tokens.
+By default, a model is a closed box with no internet and no calculator. Tools let it reach outside that box. The model requests a tool, the app runs it, and the result is added to the context window as more tokens.
 
-[Internet search](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=1864s) pulls web pages into the context window, so it is useful for anything recent or niche. [Deep research](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=2520s) combines internet search with thinking. The model searches, reads, works out what is missing and searches again, often for many minutes, before writing a report with citations.
+[Internet search](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=1864s) pulls web pages into the context window, so it is useful for anything recent or niche. [Deep research](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=2520s) combines internet search with thinking. The model searches, reads, figures out what is missing and searches again, before writing a report with citations.
 
 A [Python interpreter](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=3547s) lets the model write and run code, so it can calculate exact sums and plot charts instead of guessing. Claude's [artifacts](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=4132s) run code inside the chat to create diagrams, flashcards and small apps. [Cursor](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=4450s) is a separate app that edits the code files on your computer.
 
-You can also [upload files](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=3090s) or paste text yourself. The model then reads the actual words, instead of vaguely recalling them from training.
+You can also [upload files](https://www.youtube.com/watch?v=EWvNQjAaOHw&t=3090s) or paste text yourself. The model reads the actual words, instead of vaguely recalling them from training.
 
 ## Modalities
 
