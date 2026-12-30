@@ -16,6 +16,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="site">
     <a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <a class="about" href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
   </header>
   <main id="main">{{ content }}</main>
 </body>
