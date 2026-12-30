@@ -22,7 +22,7 @@ During pre-training, the model is fed a huge amount of internet text, and it lea
 
 A pre-trained model only knows how to continue internet documents, so if you feed it a question, it might return more questions. Post-training takes that pre-trained model, trains it on sample chats, and makes it answer like an assistant.
 
-Reinforcement learning (RL) is trial and error with a score. The model attempts a problem many ways, and whatever led to a right answer gets reinforced.
+Reinforcement learning (RL) is done through trial and error with a score. The model attempts a problem many ways, and whatever led to a right answer gets reinforced.
 
 A thinking model is one that had this extra RL. It writes out a long chain of reasoning before answering, so it is slower but better at hard maths, code and logic.
 
