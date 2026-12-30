@@ -12,7 +12,7 @@ When you start a new chat, you and the model take turns adding text chunks (toke
 ![Diagram: three training stages set the model's parameters before release. In a chat, you, your files, internet search and Python all add tokens to one ordered list, the context window, which the model reads to add the next token.](/assets/how-i-use-llms.svg)
 *How an LLM chat works, redrawn from Andrej's whiteboard*
 
-During the entire training phase of a model (all 3 stages), parameters are tuned, just like a regression. For example, given "The capital of France is", the model originally guesses nonsense before training. During training, it sees the correct next word, "Paris", and every parameter is adjusted so that "Paris" becomes more likely. This process repeats. After training, the parameters are locked. When you chat, your tokens pass through the parameters, and out come the probabilities for the next token.
+During the entire training phase of a model (all 3 stages), parameters are tuned, just like a regression. For example, before training, given "The capital of France is", the model guesses nonsense. During training, it sees the correct next word, "Paris", and every parameter adjusts so that "Paris" becomes likelier. This process repeats. After training, the parameters are fixed. When you chat, your tokens pass through the parameters, and out come the probabilities for the next token.
 
 ## A more detailed explanation of the stages
 
