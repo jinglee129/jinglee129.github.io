@@ -28,15 +28,15 @@ A thinking model is one that had this extra RL. It writes out a long chain of re
 
 ## What "probabilistic" means
 
-The model gives every possible next token a probability, conditional on all the tokens before it:
+The model assigns every possible next token a probability, conditional on all the tokens before it:
 
 $$
 P(\text{next token} \mid \text{token}_1, \text{token}_2, \ldots, \text{token}_n)
 $$
 
-This is why context helps. The more relevant tokens you give the model, the more the probabilities concentrate on the desired outcome.
+This is why context is important. The more relevant tokens you feed the model, the more the probabilities converge on the desired outcome.
 
-Two things follow. Firstly, frequency matters. Facts repeated all over the internet are recalled well, while niche facts are hazy. Secondly, probabilistic models can hallucinate. They always produce a plausible next token, whether or not they know the answer.
+There are two implications. Firstly, frequency matters; facts repeated all over the internet are remembered well, while niche facts are blurry. Secondly, probabilistic models can hallucinate. They produce a probable next token, whether or not they know the answer.
 
 ## Tools
 
