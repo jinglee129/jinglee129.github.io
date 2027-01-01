@@ -1,6 +1,7 @@
 ---
 title: I asked Claude to build Joo Chiat Road
 image: /assets/joo-chiat.jpg
+permalink: /2026/i-asked-claude-to-build-joo-chiat-road/
 ---
 
 ![Joo Chiat Road in the walk, looking north from the Alibabar corner, with shophouses on both sides and trees in the distance.](/assets/joo-chiat.jpg)
