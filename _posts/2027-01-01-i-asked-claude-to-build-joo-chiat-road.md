@@ -8,7 +8,7 @@ permalink: /2026/i-asked-claude-to-build-joo-chiat-road/
 
 Growing up in the East, I spent a lot of time in this part of town.
 
-I used Claude Opus 5.6 to build a 3D world of a strip of Joo Chiat Road, from i12 Katong to Dunman Road. I instructed Claude to go through online street images, and gave it some of my own photos. The whole process took about 5-6 hours of simple back-and-forth prompting, most of that waiting while Claude ran, and I am amazed at what frontier LLMs can do.
+I used Claude Opus 5.6 to build a 3D world of a strip of Joo Chiat Road, from i12 Katong to Dunman Road. I instructed Claude to go through online street images, and gave it some of my own photos. The whole process took about 5-6 hours of simple back-and-forth prompting, most of that waiting while Claude ran.
 
 Along the way there are boards on the history and food of the area, including how to order your kopi. Most of the shop interiors are made up. I might add more details with time.
 
